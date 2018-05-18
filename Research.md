@@ -19,7 +19,7 @@ Problem Statement: Website for travelers to explore places
 
 Target audience: Travelers
 
-Solution Proposal: The project aims to build a website to help users explore new destinations and find interesting tourist attractions. The users can anonymously search for tourist attractions and read the information and reviews associated. Registered users can add their experiences, mark destinations as visited, add images, add useful tips and travel advise. Tour providers can add details about tour packages that all the users can access and send a request for bookings.
+Solution Proposal: The project aims to build a website to help users explore new destinations and find interesting tourist attractions. The users can anonymously search for tourist attractions and read the information and reviews associated. Registered users can add their experiences, mark destinations as visited, add images, add useful tips and travel advice. Tour providers can add details about tour packages that all the users can access and send a request for bookings.
 
 
 Data Sources: izi.TRAVEL API, Triposo API
