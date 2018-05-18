@@ -7,7 +7,7 @@ Problem Statement: Social cataloging web application for books
 Target audience: Book lovers
 
 Solution Proposal:
-The project aims to build a social cataloging web application that helps users to catalog books. The users can anonymously search for the books of interest and read reviews. Registered users can add reviews to books, mark the books are read and add ratings to the books. Authors can add new their books. Authors can also include book snippets or quotes that all users can read. Registered users can post questions to the authors and authors can answer them.
+The project aims to build a social cataloging web application that helps users to catalog books. The users can anonymously search for the books of interest and read reviews. Registered users can add reviews to books, mark the books as read and add ratings to the books. Authors can add their books. Authors can also include book snippets or quotes that all users can read. Registered users can post questions to the authors and authors can answer them.
 
 Data Sources:
 Goodreads API, Google Books API, Open Library API
