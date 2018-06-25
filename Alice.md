@@ -1,1 +1,1 @@
-Alice is a Reader, Alice can search books, like books and write reviews for them
+Alice is a Reader, Alice can search books, like books, follow other readers and authors, and write reviews for them.
