@@ -1,0 +1,1 @@
+Bob is an Author. Bob can view his author page and add books that he has authored. These books are visible in his public profile. Bob can add Bio and Book Snippets to his profile
