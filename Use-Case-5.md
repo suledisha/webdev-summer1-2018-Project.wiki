@@ -1,0 +1,1 @@
+1. User can go to a public profile of an author
