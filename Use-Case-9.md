@@ -1,0 +1,5 @@
+1. Login as admin/admin
+2. You will be redirected to the admin page
+3. At the bottom, there is a link to the list of all the users called 'User List'
+4. Click on that link
+5. You will be redirected to a page that lists all the users
