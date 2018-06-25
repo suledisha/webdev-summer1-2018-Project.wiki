@@ -1,0 +1,2 @@
+Admin logs in to view his admin page.  Admin has links to Book List, Review List and User list on the same page
+Admin can view Book List having all the books, Review List having all the reviews and User List having all the users. Admin can delete books, users or reviews from here
