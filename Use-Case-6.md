@@ -7,4 +7,5 @@
 7. Click on the title of the book rendered eg (first result)
 8. You will be redirected to the detailed page for the book
 9. Click on the like button on that page
-10. This should be reflected in Alice's Profile, Alice likes Hamlet
+10. You will be redirected to your Profile page (Alice's)
+11. This should be reflected in Alice's Profile, Alice likes Hamlet
