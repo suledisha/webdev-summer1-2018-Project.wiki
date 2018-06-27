@@ -6,5 +6,6 @@
 6. The search list is rendered below
 7. Click on the title of the book rendered eg (first result)
 8. You will be redirected to the detailed page for the book
-9. Write a review for that book having a title and text
-10. This should be reflected in Alice's Profile, Alice reviewed Macbeth and the review is also visible
+9. Write a review for that book having a title and text, click on Submit Review!
+10. You will be re-directed to your Profile page (Alice's)
+11. This should be reflected in Alice's Profile, Alice reviewed Macbeth and the review is also visible
