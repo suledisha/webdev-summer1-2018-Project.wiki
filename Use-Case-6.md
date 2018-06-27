@@ -5,6 +5,6 @@
 5. Click on Find Book! button
 6. The search list is rendered below
 7. Click on the title of the book rendered eg (first result)
-8.You will be redirected to the detailed page for the book
-9. Click on the click button on that page
+8. You will be redirected to the detailed page for the book
+9. Click on the like button on that page
 10. This should be reflected in Alice's Profile, Alice likes Hamlet
